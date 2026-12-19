@@ -1,47 +1,40 @@
-# Personal Projects
+# Cybersecurity Portfolio
 
-Python projects and coursework from my B.S. in Cybersecurity at USF — networking basics, security tooling, a self-hosted server, and applied infosec labs.
+Governance, risk, and compliance work, plus technical projects and coursework from my B.S. in Cybersecurity at the University of South Florida.
 
-## Projects
+I work as an Internal Compliance Auditor, auditing dealership deal files against the FTC Safeguards Rule. The projects here are where I practice GRC work outside my day job: policies, risk registers, and control assessments built around real companies, real incidents, and real frameworks.
 
-### networking-chat
-Client-server chat app using Python sockets over TCP. Nothing fancy — just socket creation, binding, listening, and passing messages back and forth between server and client.
+## GRC Portfolio
 
-**Tech:** Python, `socket`
+| Project | Framework | Status |
+|---|---|---|
+| [EY Vendor Risk Policy](./grc-portfolio/01-ey-vendor-risk-policy) | NIST SP 800-161, NIST SP 800-53 | v1.0 |
+| Lithia Motors Risk Register | NIST IR 8286 | Planned |
+| Okta SOC 2 Gap Assessment | AICPA Trust Services Criteria | Planned |
 
-### password-strength-checker
-Tkinter GUI that checks passwords against a configurable policy (length, case, special characters) and flags anything that includes your first or last name.
+More detail in the [GRC portfolio README](./grc-portfolio).
 
-**Tech:** Python, Tkinter
+## Technical Projects
 
-### personal-server
-Home server running on a Raspberry Pi 4 — built partly for the infrastructure itself, partly as a sandbox for testing security configs. Flask REST API on the backend, custom touchscreen UI, Tailscale for remote access without opening ports.
+| Project | What it is | Tech |
+|---|---|---|
+| [Personal Home Server](./technical-projects/personal-home-server) | Raspberry Pi 4 file server with a touchscreen UI, plus a [security review](./technical-projects/personal-home-server/SECURITY-REVIEW.md) of my own code | Python, Flask, Pygame, Tailscale |
+| [Networking Chat](./technical-projects/networking-chat) | Client-server chat over TCP sockets | Python, `socket` |
+| [Password Strength Checker](./technical-projects/password-strength-checker) | GUI that checks passwords against a policy and flags personal info | Python, Tkinter |
 
-**Tech:** Python, Flask, Raspberry Pi OS, Tailscale
+## Coursework
 
-### student-policy-papers
-Coursework on IT security policy, procedure documentation, and legislative/regulatory analysis from my B.S. in Cybersecurity.
+Security policy, procedure, and legislative analysis papers, plus lab reflections from ISM4323 (Information Security). See the [coursework README](./coursework).
 
-- IT Security Policy — Procedure Paper 1
-- Procedure Paper 2
-- IT Policy & Ethics: In the News
-- Legislative Tracing and Policy Analysis
+## Certifications
 
-### usf-security-labs
-Labs from ISM4323 (Information Security) — vulnerability assessment through incident response. Starts at Lab 2 since Lab 1 was just an orientation assignment.
+- CompTIA CSAP (Security+ and CySA+)
+- AWS Certified Solutions Architect – Associate
 
+## Education
 
-- Lab 2: Vulnerability Assessment
-- Lab 3: Packet Capture and Traffic Analysis
-- Lab 4: User Authentication and Access Controls
-- Lab 5: Encryption for Confidentiality and Integrity
-- Lab 6: Common Attack Vectors
-- Lab 7: Implementing an IT Security Policy
-- Lab 8: Security Monitoring and Logging
-- Lab 9: Backup and Recovery
-- Lab 10: Incident Response and Forensic Analysis
-- Lab 11: Ethical Hacking, Part 1
+B.S. Cybersecurity, University of South Florida (December 2026). Minor in Professional and Technical Communication.
 
 ---
 
-*Author: Yamil Cortes Velez*
+**Author:** Yamil Cortes Velez · [LinkedIn](https://www.linkedin.com/in/yamil-g-cortes-velez/)
