@@ -1,0 +1,10 @@
+# python
+__pycache__/
+*.pyc
+
+# local data and secrets
+*.db
+instance/
+uploads/
+.env
+config.py
