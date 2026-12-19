@@ -9,8 +9,9 @@ I work as an Internal Compliance Auditor, auditing dealership deal files against
 | Project | Framework | Status |
 |---|---|---|
 | [EY Vendor Risk Policy](./grc-portfolio/01-ey-vendor-risk-policy) | NIST SP 800-161, NIST SP 800-53 | v1.0 |
-| Lithia Motors Risk Register | NIST IR 8286 | Planned |
-| Okta SOC 2 Gap Assessment | AICPA Trust Services Criteria | Planned |
+| [Project Guardian Case Study](./grc-portfolio/02-project-guardian) | Vendor risk, AI security controls | v1.0 |
+| Guardian Risk Register | TBD | Planned |
+| Guardian Gap Assessment | TBD | Planned |
 
 More detail in the [GRC portfolio README](./grc-portfolio).
 
